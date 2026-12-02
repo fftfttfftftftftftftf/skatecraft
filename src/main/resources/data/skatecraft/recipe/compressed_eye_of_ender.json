@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [ "EEE", "EEE", "EEE" ],
+  "key": { "E": "minecraft:ender_eye" },
+  "result": { "id": "skatecraft:compressed_eye_of_ender", "count": 1 }
+}

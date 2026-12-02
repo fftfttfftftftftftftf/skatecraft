@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "skatecraft",
+  "version": "${version}",
+  "name": "Skatecraft",
+  "description": "A lightweight arcade skateboard: ollies, flips, grabs, spins, rail grinds and combos.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.skatecraft.Skatecraft"],
+    "client": ["com.skatecraft.client.SkatecraftClient"]
+  },
+  "mixins": [
+    "skatecraft.mixins.json",
+    {
+      "config": "skatecraft.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

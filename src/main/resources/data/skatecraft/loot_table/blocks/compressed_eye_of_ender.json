@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    { "rolls": 1, "entries": [ { "type": "minecraft:item", "name": "skatecraft:compressed_eye_of_ender" } ],
+      "conditions": [ { "condition": "minecraft:survives_explosion" } ] }
+  ]
+}

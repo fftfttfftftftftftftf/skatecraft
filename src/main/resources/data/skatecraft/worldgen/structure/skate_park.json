@@ -1,0 +1,7 @@
+{
+  "type": "skatecraft:skate_park",
+  "biomes": "#skatecraft:has_skate_park",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "beard_thin"
+}

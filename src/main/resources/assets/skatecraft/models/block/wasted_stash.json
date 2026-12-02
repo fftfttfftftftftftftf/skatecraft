@@ -1,0 +1,48 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "body": "minecraft:block/obsidian",
+    "lid": "minecraft:block/crying_obsidian",
+    "latch": "minecraft:block/end_portal_frame_eye",
+    "particle": "minecraft:block/obsidian"
+  },
+  "elements": [
+    {
+      "name": "base",
+      "from": [1, 0, 1],
+      "to": [15, 10, 15],
+      "faces": {
+        "down":  {"uv": [1, 1, 15, 15], "texture": "#body", "cullface": "down"},
+        "north": {"uv": [1, 6, 15, 16], "texture": "#body"},
+        "south": {"uv": [1, 6, 15, 16], "texture": "#body"},
+        "east":  {"uv": [1, 6, 15, 16], "texture": "#body"},
+        "west":  {"uv": [1, 6, 15, 16], "texture": "#body"}
+      }
+    },
+    {
+      "name": "lid",
+      "from": [1, 10, 1],
+      "to": [15, 14, 15],
+      "faces": {
+        "up":    {"uv": [1, 1, 15, 15], "texture": "#lid"},
+        "down":  {"uv": [1, 1, 15, 15], "texture": "#lid"},
+        "north": {"uv": [1, 2, 15, 6], "texture": "#lid"},
+        "south": {"uv": [1, 2, 15, 6], "texture": "#lid"},
+        "east":  {"uv": [1, 2, 15, 6], "texture": "#lid"},
+        "west":  {"uv": [1, 2, 15, 6], "texture": "#lid"}
+      }
+    },
+    {
+      "name": "latch",
+      "from": [7, 7, 0],
+      "to": [9, 11, 1],
+      "faces": {
+        "north": {"uv": [6, 5, 10, 11], "texture": "#latch"},
+        "east":  {"uv": [6, 5, 7, 11], "texture": "#latch"},
+        "west":  {"uv": [9, 5, 10, 11], "texture": "#latch"},
+        "up":    {"uv": [6, 5, 10, 6], "texture": "#latch"},
+        "down":  {"uv": [6, 10, 10, 11], "texture": "#latch"}
+      }
+    }
+  ]
+}

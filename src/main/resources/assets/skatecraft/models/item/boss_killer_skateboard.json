@@ -1,0 +1,7 @@
+{
+  "parent": "skatecraft:item/skateboard",
+  "textures": {
+    "board": "skatecraft:item/boss_killer_skateboard",
+    "particle": "skatecraft:item/boss_killer_skateboard"
+  }
+}

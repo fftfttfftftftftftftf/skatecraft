@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.skatecraft.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BossAiMixin",
+    "ItemEntityMixin",
+    "LivingEntityMixin",
+    "MobMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

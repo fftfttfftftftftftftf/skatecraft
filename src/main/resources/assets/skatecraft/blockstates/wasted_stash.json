@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "skatecraft:block/wasted_stash" },
+    "facing=east":  { "model": "skatecraft:block/wasted_stash", "y": 90 },
+    "facing=south": { "model": "skatecraft:block/wasted_stash", "y": 180 },
+    "facing=west":  { "model": "skatecraft:block/wasted_stash", "y": 270 }
+  }
+}

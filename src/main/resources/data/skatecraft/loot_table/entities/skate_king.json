@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    { "rolls": 1, "entries": [ { "type": "minecraft:item", "name": "skatecraft:skate_king_crown" } ] },
+    { "rolls": 1, "entries": [ { "type": "minecraft:item", "name": "skatecraft:compressed_eye_of_ender",
+        "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 2 } } ] } ] },
+    { "rolls": 1, "entries": [ { "type": "minecraft:item", "name": "skatecraft:skateboard" } ] }
+  ]
+}

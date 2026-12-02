@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [ "skatecraft:skateboard", "skatecraft:compressed_eye_of_ender", "skatecraft:compressed_eye_of_ender" ],
+  "result": { "id": "skatecraft:boss_killer_skateboard", "count": 1 }
+}

@@ -1,0 +1,12 @@
+{
+  "description": { "translate": "enchantment.skatecraft.heart_killer" },
+  "supported_items": "minecraft:netherite_sword",
+  "primary_items": "minecraft:netherite_sword",
+  "weight": 2,
+  "max_level": 2,
+  "min_cost": { "base": 12, "per_level_above_first": 26 },
+  "max_cost": { "base": 62, "per_level_above_first": 26 },
+  "anvil_cost": 4,
+  "slots": [ "mainhand" ],
+  "effects": {}
+}

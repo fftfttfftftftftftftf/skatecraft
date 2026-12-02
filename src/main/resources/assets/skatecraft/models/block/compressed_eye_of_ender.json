@@ -1,0 +1,1 @@
+{ "parent": "minecraft:block/cube_all", "textures": { "all": "skatecraft:block/compressed_eye_of_ender" } }

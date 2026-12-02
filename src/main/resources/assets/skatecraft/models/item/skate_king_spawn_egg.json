@@ -1,0 +1,1 @@
+{ "parent": "minecraft:item/generated", "textures": { "layer0": "skatecraft:item/skate_king_spawn_egg" } }

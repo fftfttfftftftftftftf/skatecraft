@@ -1,0 +1,136 @@
+{
+  "textures": {
+    "board": "skatecraft:item/skateboard",
+    "particle": "skatecraft:item/skateboard"
+  },
+  "elements": [
+    {
+      "name": "deck",
+      "from": [5, 2.5, 0.5],
+      "to": [11, 3.5, 15.5],
+      "faces": {
+        "up":    {"uv": [0, 0, 6, 15], "texture": "#board"},
+        "down":  {"uv": [6, 0, 12, 15], "texture": "#board"},
+        "north": {"uv": [12, 0, 13, 1], "texture": "#board"},
+        "south": {"uv": [12, 0, 13, 1], "texture": "#board"},
+        "east":  {"uv": [12, 0, 13, 15], "texture": "#board", "rotation": 90},
+        "west":  {"uv": [12, 0, 13, 15], "texture": "#board", "rotation": 90}
+      }
+    },
+    {
+      "name": "truck_front",
+      "from": [6, 1.5, 2.5],
+      "to": [10, 2.5, 4.5],
+      "faces": {
+        "up":    {"uv": [13, 0, 16, 2], "texture": "#board"},
+        "down":  {"uv": [13, 0, 16, 2], "texture": "#board"},
+        "north": {"uv": [13, 2, 16, 3], "texture": "#board"},
+        "south": {"uv": [13, 2, 16, 3], "texture": "#board"},
+        "east":  {"uv": [13, 2, 15, 3], "texture": "#board"},
+        "west":  {"uv": [13, 2, 15, 3], "texture": "#board"}
+      }
+    },
+    {
+      "name": "truck_back",
+      "from": [6, 1.5, 11.5],
+      "to": [10, 2.5, 13.5],
+      "faces": {
+        "up":    {"uv": [13, 0, 16, 2], "texture": "#board"},
+        "down":  {"uv": [13, 0, 16, 2], "texture": "#board"},
+        "north": {"uv": [13, 2, 16, 3], "texture": "#board"},
+        "south": {"uv": [13, 2, 16, 3], "texture": "#board"},
+        "east":  {"uv": [13, 2, 15, 3], "texture": "#board"},
+        "west":  {"uv": [13, 2, 15, 3], "texture": "#board"}
+      }
+    },
+    {
+      "name": "wheel_fl",
+      "from": [4.5, 0, 2.75],
+      "to": [6, 1.5, 4.25],
+      "faces": {
+        "up":    {"uv": [13, 4, 14.5, 5.5], "texture": "#board"},
+        "down":  {"uv": [13, 4, 14.5, 5.5], "texture": "#board"},
+        "north": {"uv": [13, 4, 14.5, 5.5], "texture": "#board"},
+        "south": {"uv": [13, 4, 14.5, 5.5], "texture": "#board"},
+        "east":  {"uv": [13, 4, 14.5, 5.5], "texture": "#board"},
+        "west":  {"uv": [14.5, 4, 16, 5.5], "texture": "#board"}
+      }
+    },
+    {
+      "name": "wheel_fr",
+      "from": [10, 0, 2.75],
+      "to": [11.5, 1.5, 4.25],
+      "faces": {
+        "up":    {"uv": [13, 4, 14.5, 5.5], "texture": "#board"},
+        "down":  {"uv": [13, 4, 14.5, 5.5], "texture": "#board"},
+        "north": {"uv": [13, 4, 14.5, 5.5], "texture": "#board"},
+        "south": {"uv": [13, 4, 14.5, 5.5], "texture": "#board"},
+        "east":  {"uv": [14.5, 4, 16, 5.5], "texture": "#board"},
+        "west":  {"uv": [13, 4, 14.5, 5.5], "texture": "#board"}
+      }
+    },
+    {
+      "name": "wheel_bl",
+      "from": [4.5, 0, 11.75],
+      "to": [6, 1.5, 13.25],
+      "faces": {
+        "up":    {"uv": [13, 4, 14.5, 5.5], "texture": "#board"},
+        "down":  {"uv": [13, 4, 14.5, 5.5], "texture": "#board"},
+        "north": {"uv": [13, 4, 14.5, 5.5], "texture": "#board"},
+        "south": {"uv": [13, 4, 14.5, 5.5], "texture": "#board"},
+        "east":  {"uv": [13, 4, 14.5, 5.5], "texture": "#board"},
+        "west":  {"uv": [14.5, 4, 16, 5.5], "texture": "#board"}
+      }
+    },
+    {
+      "name": "wheel_br",
+      "from": [10, 0, 11.75],
+      "to": [11.5, 1.5, 13.25],
+      "faces": {
+        "up":    {"uv": [13, 4, 14.5, 5.5], "texture": "#board"},
+        "down":  {"uv": [13, 4, 14.5, 5.5], "texture": "#board"},
+        "north": {"uv": [13, 4, 14.5, 5.5], "texture": "#board"},
+        "south": {"uv": [13, 4, 14.5, 5.5], "texture": "#board"},
+        "east":  {"uv": [14.5, 4, 16, 5.5], "texture": "#board"},
+        "west":  {"uv": [13, 4, 14.5, 5.5], "texture": "#board"}
+      }
+    }
+  ],
+  "display": {
+    "fixed": {
+      "rotation": [0, 0, 0],
+      "translation": [0, 0, 0],
+      "scale": [1, 1, 1]
+    },
+    "gui": {
+      "rotation": [55, 45, 0],
+      "translation": [0, 1, 0],
+      "scale": [0.9, 0.9, 0.9]
+    },
+    "ground": {
+      "rotation": [0, 0, 0],
+      "translation": [0, 2, 0],
+      "scale": [0.6, 0.6, 0.6]
+    },
+    "thirdperson_righthand": {
+      "rotation": [0, 0, 90],
+      "translation": [0, 2, 1],
+      "scale": [0.6, 0.6, 0.6]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [0, 0, -90],
+      "translation": [0, 2, 1],
+      "scale": [0.6, 0.6, 0.6]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, 20, 70],
+      "translation": [1, 3, 0],
+      "scale": [0.6, 0.6, 0.6]
+    },
+    "firstperson_lefthand": {
+      "rotation": [0, -20, -70],
+      "translation": [1, 3, 0],
+      "scale": [0.6, 0.6, 0.6]
+    }
+  }
+}

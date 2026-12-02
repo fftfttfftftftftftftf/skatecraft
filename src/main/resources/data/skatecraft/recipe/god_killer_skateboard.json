@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [ "skatecraft:boss_killer_skateboard", "skatecraft:skate_king_crown" ],
+  "result": { "id": "skatecraft:god_killer_skateboard", "count": 1 }
+}

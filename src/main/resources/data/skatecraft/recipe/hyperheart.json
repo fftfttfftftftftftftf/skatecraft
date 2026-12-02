@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [ "HHH", "IEI", "I I" ],
+  "key": { "H": "skatecraft:skelly_head", "I": "minecraft:iron_ingot", "E": "skatecraft:compressed_eye_of_ender" },
+  "result": { "id": "skatecraft:hyperheart", "count": 1 }
+}

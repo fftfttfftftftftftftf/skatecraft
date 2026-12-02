@@ -1,0 +1,34 @@
+{
+    "variants":  {
+                     "facing=north,part=foot":  {
+                                                    "model":  "skatecraft:block/skate_ramp_foot"
+                                                },
+                     "facing=east,part=foot":  {
+                                                   "model":  "skatecraft:block/skate_ramp_foot",
+                                                   "y":  90
+                                               },
+                     "facing=south,part=foot":  {
+                                                    "model":  "skatecraft:block/skate_ramp_foot",
+                                                    "y":  180
+                                                },
+                     "facing=west,part=foot":  {
+                                                   "model":  "skatecraft:block/skate_ramp_foot",
+                                                   "y":  270
+                                               },
+                     "facing=north,part=head":  {
+                                                    "model":  "skatecraft:block/skate_ramp_head"
+                                                },
+                     "facing=east,part=head":  {
+                                                   "model":  "skatecraft:block/skate_ramp_head",
+                                                   "y":  90
+                                               },
+                     "facing=south,part=head":  {
+                                                    "model":  "skatecraft:block/skate_ramp_head",
+                                                    "y":  180
+                                                },
+                     "facing=west,part=head":  {
+                                                   "model":  "skatecraft:block/skate_ramp_head",
+                                                   "y":  270
+                                               }
+                 }
+}

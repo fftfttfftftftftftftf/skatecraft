@@ -1,0 +1,27 @@
+# Gradle / Loom
+.gradle/
+build/
+run/
+.kotlin/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code local files
+.claude/
+
+# Keep the wrapper
+!gradle/wrapper/gradle-wrapper.jar

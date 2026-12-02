@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "skatecraft-gametest",
+  "version": "1.0.0",
+  "name": "Skatecraft Game Tests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-client-gametest": ["com.skatecraft.test.SkatecraftClientGameTest"]
+  },
+  "depends": {
+    "skatecraft": "*"
+  }
+}
